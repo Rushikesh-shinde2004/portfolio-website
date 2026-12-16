@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#8b5cf6" />
+      <stop offset="100%" stop-color="#38bdf8" />
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="14" fill="#000000" />
+  <rect x="0.75" y="0.75" width="62.5" height="62.5" rx="13.25" fill="none" stroke="url(#g)" stroke-opacity="0.55" />
+  <text
+    x="32"
+    y="41"
+    font-family="Inter Tight, Inter, ui-sans-serif, sans-serif"
+    font-size="24"
+    font-weight="600"
+    letter-spacing="-1.4"
+    fill="#f2f3f8"
+    text-anchor="middle"
+  >RS</text>
+  <rect x="21" y="47" width="22" height="1.6" rx="0.8" fill="url(#g)" />
+</svg>

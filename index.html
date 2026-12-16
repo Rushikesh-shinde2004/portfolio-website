@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="color-scheme" content="dark light" />
+    <meta name="theme-color" content="#000000" />
+    <script>
+      // Apply the saved theme before first paint, so the page does not flash.
+      try {
+        var savedTheme = localStorage.getItem('rs:theme')
+        if (savedTheme === 'light' || savedTheme === 'ocean' || savedTheme === 'dark') {
+          document.documentElement.dataset.theme = savedTheme
+        }
+      } catch (e) {}
+    </script>
+    <title>Rushikesh Shinde — Aspiring Software Developer, Cloud &amp; DevOps</title>
+    <meta
+      name="description"
+      content="Rushikesh Shinde — aspiring software developer and cloud/DevOps enthusiast in Pune. AWS, Docker, Jenkins and Linux, documented through hands-on infrastructure projects and case studies."
+    />
+    <meta name="author" content="Rushikesh Ganesh Shinde" />
+    <meta name="robots" content="index, follow" />
+    <link rel="canonical" href="https://rushikesh-shinde-portfolio-v0ugt3.freebuff.site/" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Rushikesh Shinde" />
+    <meta property="og:title" content="Rushikesh Shinde — Building digital experiences that matter" />
+    <meta
+      property="og:description"
+      content="Aspiring software developer and cloud/DevOps enthusiast. AWS, Docker, Jenkins and Linux, documented through hands-on projects."
+    />
+    <meta property="og:url" content="https://rushikesh-shinde-portfolio-v0ugt3.freebuff.site/" />
+    <meta property="og:image" content="https://rushikesh-shinde-portfolio-v0ugt3.freebuff.site/work/aws.jpg" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Rushikesh Shinde — Building digital experiences that matter" />
+    <meta
+      name="twitter:description"
+      content="Aspiring software developer and cloud/DevOps enthusiast. AWS, Docker, Jenkins and Linux."
+    />
+    <meta name="twitter:image" content="https://rushikesh-shinde-portfolio-v0ugt3.freebuff.site/work/aws.jpg" />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Rushikesh Ganesh Shinde",
+        "jobTitle": "Aspiring Software Developer",
+        "description": "Cloud computing and DevOps enthusiast working with AWS, Docker, Jenkins and Linux.",
+        "url": "https://rushikesh-shinde-portfolio-v0ugt3.freebuff.site/",
+        "email": "mailto:rushikeshshinde1028@gmail.com",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Pune",
+          "addressRegion": "Maharashtra",
+          "addressCountry": "IN"
+        },
+        "alumniOf": {
+          "@type": "CollegeOrUniversity",
+          "name": "New Arts, Commerce & Science College, Ahmednagar"
+        },
+        "sameAs": [
+          "https://www.linkedin.com/in/rushikesh-shinde-34b867225",
+          "https://github.com/Rushikesh-shinde2004"
+        ]
+      }
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
