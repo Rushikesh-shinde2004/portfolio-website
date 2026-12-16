@@ -1,0 +1,115 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 5 0 R /F2 6 0 R >> >> /Contents 4 0 R >>
+endobj
+4 0 obj
+<< /Length 8245 >>
+stream
+BT /F2 23 Tf 0.07 0.07 0.09 rg -0.4 Tc 46.00 791.89 Td (RUSHIKESH SHINDE) Tj ET
+BT /F1 9.4 Tf 0.36 0.37 0.41 rg 0 Tc 46.00 775.89 Td (BBA \(Computer Applications\) Graduate / Cloud Computing & DevOps Enthusiast) Tj ET
+BT /F1 8.2 Tf 0.36 0.37 0.41 rg 0 Tc 46.00 762.89 Td (+91 7038515896   |   Pune, Maharashtra, India   |   rushikeshshinde1028@gmail.com) Tj ET
+BT /F1 8.2 Tf 0.36 0.37 0.41 rg 0 Tc 46.00 751.39 Td (linkedin.com/in/rushikesh-shinde-34b867225   |   github.com/Rushikesh-shinde2004) Tj ET
+BT /F1 8.2 Tf 0.42 0.24 0.72 rg 0 Tc 46.00 739.89 Td (Portfolio: rushikesh-shinde-portfolio-v0ugt3.freebuff.site) Tj ET
+0.42 0.24 0.72 RG 0.6 w 46 730.89 m 549.28 730.89 l S
+BT /F2 8.4 Tf 0.42 0.24 0.72 rg 1.5 Tc 46.00 711.89 Td (SUMMARY) Tj ET
+0.86 0.86 0.88 RG 0.6 w 46 706.89 m 549.28 706.89 l S
+BT /F1 9.2 Tf 0.36 0.37 0.41 rg 0 Tc 46.00 694.89 Td (BBA \(Computer Applications\) graduate with hands-on, self-driven experience in cloud computing, Linux systems,) Tj ET
+BT /F1 9.2 Tf 0.36 0.37 0.41 rg 0 Tc 46.00 682.29 Td (containerization and CI/CD automation. Combines a business and communication background with practical exposure to) Tj ET
+BT /F1 9.2 Tf 0.36 0.37 0.41 rg 0 Tc 46.00 669.69 Td (AWS, Docker, Jenkins and scripting through independent projects and certifications. Currently pursuing an MCA to deepen) Tj ET
+BT /F1 9.2 Tf 0.36 0.37 0.41 rg 0 Tc 46.00 657.09 Td (core computer-science fundamentals. Fast learner, comfortable picking up new tools and working with technical and) Tj ET
+BT /F1 9.2 Tf 0.36 0.37 0.41 rg 0 Tc 46.00 644.49 Td (non-technical stakeholders.) Tj ET
+BT /F2 8.4 Tf 0.42 0.24 0.72 rg 1.5 Tc 46.00 619.89 Td (TECHNICAL SKILLS) Tj ET
+0.86 0.86 0.88 RG 0.6 w 46 614.89 m 549.28 614.89 l S
+BT /F2 8.8 Tf 0.07 0.07 0.09 rg 0 Tc 46.00 602.89 Td (Cloud & DevOps) Tj ET
+BT /F1 8.8 Tf 0.36 0.37 0.41 rg 0 Tc 154.00 602.89 Td (AWS \(EC2, S3, IAM, Security Groups, CloudWatch\), Docker, Docker Compose, Jenkins, CI/CD,) Tj ET
+BT /F1 8.8 Tf 0.36 0.37 0.41 rg 0 Tc 154.00 591.09 Td (Linux, Shell Scripting) Tj ET
+BT /F2 8.8 Tf 0.07 0.07 0.09 rg 0 Tc 46.00 576.89 Td (Programming & Web) Tj ET
+BT /F1 8.8 Tf 0.36 0.37 0.41 rg 0 Tc 154.00 576.89 Td (Python, C, C++, Java \(coursework\), JavaScript, HTML, CSS, PHP, SQL / MySQL) Tj ET
+BT /F2 8.8 Tf 0.07 0.07 0.09 rg 0 Tc 46.00 562.69 Td (Tools & Platforms) Tj ET
+BT /F1 8.8 Tf 0.36 0.37 0.41 rg 0 Tc 154.00 562.69 Td (Git, GitHub, Computer Networking fundamentals, MS Office) Tj ET
+BT /F2 8.4 Tf 0.42 0.24 0.72 rg 1.5 Tc 46.00 542.49 Td (PROJECTS) Tj ET
+0.86 0.86 0.88 RG 0.6 w 46 537.49 m 549.28 537.49 l S
+BT /F2 9.4 Tf 0.07 0.07 0.09 rg 0 Tc 46.00 525.49 Td (Dockerized Multi-Container Web Application) Tj ET
+BT /F1 7.8 Tf 0.55 0.56 0.6 rg 0 Tc 409.82 525.49 Td (Docker, Docker Compose, PHP, MySQL) Tj ET
+BT /F1 8.8 Tf 0.55 0.56 0.6 rg 0 Tc 46.00 513.29 Td (-) Tj ET
+BT /F1 8.8 Tf 0.36 0.37 0.41 rg 0 Tc 58.00 513.29 Td (Containerized a PHP + MySQL application and configured container networking and persistent storage so data survived) Tj ET
+BT /F1 8.8 Tf 0.36 0.37 0.41 rg 0 Tc 58.00 501.49 Td (container restarts.) Tj ET
+BT /F1 8.8 Tf 0.55 0.56 0.6 rg 0 Tc 46.00 489.69 Td (-) Tj ET
+BT /F1 8.8 Tf 0.36 0.37 0.41 rg 0 Tc 58.00 489.69 Td (Split the application and database into separate services, with credentials moved out of source into environment) Tj ET
+BT /F1 8.8 Tf 0.36 0.37 0.41 rg 0 Tc 58.00 477.89 Td (configuration.) Tj ET
+BT /F2 9.4 Tf 0.07 0.07 0.09 rg 0 Tc 46.00 463.09 Td (AWS Cloud Infrastructure Lab) Tj ET
+BT /F1 7.8 Tf 0.55 0.56 0.6 rg 0 Tc 435.71 463.09 Td (AWS EC2, IAM, S3, CloudWatch) Tj ET
+BT /F1 8.8 Tf 0.55 0.56 0.6 rg 0 Tc 46.00 450.89 Td (-) Tj ET
+BT /F1 8.8 Tf 0.36 0.37 0.41 rg 0 Tc 58.00 450.89 Td (Deployed and configured EC2 instances, security groups and IAM roles; set up S3 storage and CloudWatch monitoring on the) Tj ET
+BT /F1 8.8 Tf 0.36 0.37 0.41 rg 0 Tc 58.00 439.09 Td (AWS Free Tier.) Tj ET
+BT /F1 8.8 Tf 0.55 0.56 0.6 rg 0 Tc 46.00 427.29 Td (-) Tj ET
+BT /F1 8.8 Tf 0.36 0.37 0.41 rg 0 Tc 58.00 427.29 Td (Applied least-privilege access with an instance role scoped to a single bucket, plus alarms on sustained high CPU.) Tj ET
+BT /F2 9.4 Tf 0.07 0.07 0.09 rg 0 Tc 46.00 412.49 Td (Jenkins CI/CD Pipeline Automation) Tj ET
+BT /F1 7.8 Tf 0.55 0.56 0.6 rg 0 Tc 436.73 412.49 Td (Jenkins, GitHub, Shell Scripting) Tj ET
+BT /F1 8.8 Tf 0.55 0.56 0.6 rg 0 Tc 46.00 400.29 Td (-) Tj ET
+BT /F1 8.8 Tf 0.36 0.37 0.41 rg 0 Tc 58.00 400.29 Td (Configured a local Jenkins server integrated with GitHub to simulate an automated build-test-deploy workflow.) Tj ET
+BT /F1 8.8 Tf 0.55 0.56 0.6 rg 0 Tc 46.00 388.49 Td (-) Tj ET
+BT /F1 8.8 Tf 0.36 0.37 0.41 rg 0 Tc 58.00 388.49 Td (Wrote separate build, test and deploy stages with real exit codes, webhook triggers and console logging.) Tj ET
+BT /F2 9.4 Tf 0.07 0.07 0.09 rg 0 Tc 46.00 373.69 Td (Personal Portfolio Website) Tj ET
+BT /F1 7.8 Tf 0.55 0.56 0.6 rg 0 Tc 432.59 373.69 Td (React, TypeScript, Three.js, PHP) Tj ET
+BT /F1 8.8 Tf 0.55 0.56 0.6 rg 0 Tc 46.00 361.49 Td (-) Tj ET
+BT /F1 8.8 Tf 0.36 0.37 0.41 rg 0 Tc 58.00 361.49 Td (Built a responsive personal portfolio with a PHP-based contact-form backend, later rebuilt in React and TypeScript with an) Tj ET
+BT /F1 8.8 Tf 0.36 0.37 0.41 rg 0 Tc 58.00 349.69 Td (interactive 3D hero; deployed on Cloudflare Workers.) Tj ET
+BT /F2 8.4 Tf 0.42 0.24 0.72 rg 1.5 Tc 46.00 331.89 Td (EDUCATION) Tj ET
+0.86 0.86 0.88 RG 0.6 w 46 326.89 m 549.28 326.89 l S
+BT /F2 9.2 Tf 0.07 0.07 0.09 rg 0 Tc 46.00 314.89 Td (Master of Computer Applications \(MCA\)) Tj ET
+BT /F1 7.8 Tf 0.42 0.24 0.72 rg 0 Tc 511.14 314.89 Td (In progress) Tj ET
+BT /F1 8.4 Tf 0.36 0.37 0.41 rg 0 Tc 46.00 304.09 Td (Asma Institute of Management, Pune) Tj ET
+BT /F1 8.4 Tf 0.36 0.37 0.41 rg 0 Tc 46.00 293.69 Td (Admitted through DTE Maharashtra CAP. Focus on computer-science fundamentals alongside applied cloud and DevOps work.) Tj ET
+BT /F2 9.2 Tf 0.07 0.07 0.09 rg 0 Tc 46.00 279.89 Td (Bachelor of Business Administration \(Computer Applications\)) Tj ET
+BT /F1 7.8 Tf 0.42 0.24 0.72 rg 0 Tc 494.84 279.89 Td (Graduated 2026) Tj ET
+BT /F1 8.4 Tf 0.36 0.37 0.41 rg 0 Tc 46.00 269.09 Td (New Arts, Commerce & Science College, Ahmednagar) Tj ET
+BT /F1 8.4 Tf 0.36 0.37 0.41 rg 0 Tc 46.00 258.69 Td (CGPA 6.05/10. Relevant coursework: Computer Networks, Database Management Systems, Web Technologies, Software) Tj ET
+BT /F1 8.4 Tf 0.36 0.37 0.41 rg 0 Tc 46.00 247.89 Td (Engineering.) Tj ET
+BT /F2 8.4 Tf 0.42 0.24 0.72 rg 1.5 Tc 46.00 232.09 Td (CERTIFICATIONS & SELF-LEARNING) Tj ET
+0.86 0.86 0.88 RG 0.6 w 46 227.09 m 549.28 227.09 l S
+BT /F1 8.6 Tf 0.55 0.56 0.6 rg 0 Tc 46.00 215.09 Td (-) Tj ET
+BT /F1 8.6 Tf 0.36 0.37 0.41 rg 0 Tc 58.00 215.09 Td (AWS Cloud Practitioner Essentials - AWS Skill Builder \(self-paced\)) Tj ET
+BT /F1 8.6 Tf 0.55 0.56 0.6 rg 0 Tc 46.00 203.89 Td (-) Tj ET
+BT /F1 8.6 Tf 0.36 0.37 0.41 rg 0 Tc 58.00 203.89 Td (Computer Networking Concepts - Cisco Networking Academy / self-study) Tj ET
+BT /F1 8.6 Tf 0.55 0.56 0.6 rg 0 Tc 46.00 192.69 Td (-) Tj ET
+BT /F1 8.6 Tf 0.36 0.37 0.41 rg 0 Tc 58.00 192.69 Td (Linux, Docker & Jenkins Fundamentals - official documentation and hands-on labs) Tj ET
+BT /F1 8.6 Tf 0.55 0.56 0.6 rg 0 Tc 46.00 181.49 Td (-) Tj ET
+BT /F1 8.6 Tf 0.36 0.37 0.41 rg 0 Tc 58.00 181.49 Td (Python Automation - self-paced learning and practice projects) Tj ET
+BT /F2 8.4 Tf 0.42 0.24 0.72 rg 1.5 Tc 46.00 166.29 Td (ADDITIONAL) Tj ET
+0.86 0.86 0.88 RG 0.6 w 46 161.29 m 549.28 161.29 l S
+BT /F2 8.6 Tf 0.07 0.07 0.09 rg 0 Tc 46.00 149.29 Td (Strengths) Tj ET
+BT /F1 8.5 Tf 0.36 0.37 0.41 rg 0 Tc 120.00 149.29 Td (Quick learner, adaptable, problem-solving mindset, comfortable learning new tools, team- and) Tj ET
+BT /F1 8.5 Tf 0.36 0.37 0.41 rg 0 Tc 120.00 138.29 Td (customer-oriented.) Tj ET
+BT /F2 8.6 Tf 0.07 0.07 0.09 rg 0 Tc 46.00 125.89 Td (Languages) Tj ET
+BT /F1 8.5 Tf 0.36 0.37 0.41 rg 0 Tc 120.00 125.89 Td (English \(Professional Working Proficiency\), Hindi \(Fluent\), Marathi \(Native\).) Tj ET
+0.86 0.86 0.88 RG 0.6 w 46 102.89 m 549.28 102.89 l S
+BT /F1 7.6 Tf 0.55 0.56 0.6 rg 0 Tc 46.00 90.89 Td (Portfolio and project write-ups: rushikesh-shinde-portfolio-v0ugt3.freebuff.site) Tj ET
+endstream
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+6 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>
+endobj
+xref
+0 7
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000257 00000 n 
+0000008554 00000 n 
+0000008651 00000 n 
+trailer
+<< /Size 7 /Root 1 0 R >>
+startxref
+8753
+%%EOF
