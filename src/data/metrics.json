@@ -1,0 +1,21 @@
+{
+  "generatedBy": "scripts/site_audit.py",
+  "items": [
+    {
+      "label": "Projects",
+      "value": 4
+    },
+    {
+      "label": "Technologies",
+      "value": 19
+    },
+    {
+      "label": "Design decisions",
+      "value": 16
+    },
+    {
+      "label": "Certifications",
+      "value": 4
+    }
+  ]
+}
